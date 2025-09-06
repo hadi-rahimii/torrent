@@ -1,0 +1,19 @@
+tests/__init__.py:
+
+ 
+
+tests/conftest.py:
+
+import pytest
+
+@pytest.fixture
+def sample_fixture():
+    return "sample data"
+
+pytest.ini:
+
+[pytest]
+testpaths = tests
+markers =
+    smoke: mark test as smoke test
+    regression: mark test as regression test
